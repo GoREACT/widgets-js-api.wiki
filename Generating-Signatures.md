@@ -1,0 +1,107 @@
+Generating a signature
+A validation key is generated used an md5 hash combining the following properties:
+
+```
+md5(app_key + secret_key + user_id + timestamp)
+```
+
+##### Generating a signature in Node.js
+
+```js
+var crypto = require('crypto');
+
+var app_key = "9plmvlph";
+var app_secret = "super_secret_key";
+var user_id = "5432b03462ccc7ea7bcc2c41";
+var expiration = Math.floor(Date.now() / 1000) + 180; // expires after 180 seconds
+
+var str = app_key + app_secret + user_id + expiration;
+var signature = crypto.createHash('md5').update(str).digest("hex");
+```
+
+##### Generating a signature in PHP
+
+```php
+$request['app_key'] = '9plmvlph';
+$app_secret = 'super_secret_key';
+$request['user_id'] = '5432b03462ccc7ea7bcc2c41';
+$request['expiration'] = time() + 180; // expires after 180 seconds
+(.. add other items to request as desired ..)
+ksort($request);
+$signature = md5(join('',array_values($request)) . $app_secret);
+```
+
+##### Generating a signature in Coldfusion
+
+```js
+app_key = "9plmvlph";
+app_secret = "super_secret_key";
+user_id = "5432b03462ccc7ea7bcc2c41";
+timestamp = now().getTime() + 180; // expires after 180 seconds
+
+str = app_key + app_secret + user_id + timestamp;
+signature = LCase(Hash(str));
+```
+
+##### Generating a signature in Python
+
+```python
+import md5
+import time
+
+app_key = "9plmvlph"
+app_secret = "super_secret_key"
+user_id = "5432b03462ccc7ea7bcc2c41"
+timestamp = int(time.time() + 180) // expires after 180 seconds
+
+str = app_key + app_secret + user_id + timestamp;
+
+m = md5.new()
+m.update(str)
+signature = m.hexdigest()
+```
+
+##### Generating a signature in Ruby
+
+```ruby
+require "digest"
+
+app_key = "9plmvlph";
+app_secret = "super_secret_key";
+user_id = "5432b03462ccc7ea7bcc2c41";
+timestamp = Time.now.to_i + 180; // expires after 180 seconds 
+
+str = app_key + app_secret + user_id + timestamp;
+
+signature = Digest::MD5.hexdigest(str);
+```
+
+##### Generating a signature in Go
+
+```go
+package main
+
+import (
+    "strconv"
+    "fmt"
+    "time"
+    "crypto/md5"
+    "encoding/hex"
+)
+
+func main() {
+   var app_key = "9plmvlph";
+   var app_secret = "super_secret_key";
+   var user_id = "5432b03462ccc7ea7bcc2c41";
+   var timestamp = strconv.FormatInt(time.Now().Unix() + 180, 10); // expires after 180 seconds
+
+   var str string = app_key + app_secret + user_id + timestamp;
+
+   hasher := md5.New();
+   hasher.Write([]byte(str));
+
+   var signature = hex.EncodeToString(hasher.Sum(nil));
+
+   fmt.Println(signature)
+}
+```
