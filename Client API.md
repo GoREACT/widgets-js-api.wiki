@@ -1,4 +1,3 @@
-# GoREACT's Widget Client API
 A lightweight library for interfacing with GoREACT widgets.
 
 ##Paste the following code
