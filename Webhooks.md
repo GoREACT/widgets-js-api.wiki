@@ -1,4 +1,4 @@
-GoReact will call a webhook with the following information after a recording or upload
+GoReact will call a webhook with the following information after a recording or upload.
 
 ```js
 {
