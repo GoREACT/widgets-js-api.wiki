@@ -7,7 +7,7 @@ GoReact will call a webhook with the following information after a recording or 
     // Context where media was recorded / uploaded
     context_id: "5432b0923ea55a487d96b076",
     // Collaboration session id
-    goreact_id: “1232b03462ccc7ea7bcc2431”,
+    goreact_id: "1232b03462ccc7ea7bcc2431",
     // Media url
     media_url: "http://media.goreact.com/7632b03462ccc7ea7bcc2c41.mp4",
     // Media thumbnail
