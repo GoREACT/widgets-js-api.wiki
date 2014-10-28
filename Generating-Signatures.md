@@ -22,14 +22,21 @@ var signature = crypto.createHash('md5').update(str).digest("hex");
 ##### Generating a signature in PHP
 
 ```php
-$request['app_key'] = '9plmvlph';
-$app_secret = 'super_secret_key';
-$request['user_id'] = '5432b03462ccc7ea7bcc2c41';
-$request['expiration'] = time() + 180; // expires after 180 seconds
-(.. add other items to request as desired ..)
-ksort($request);
-$signature = md5(join('',array_values($request)) . $app_secret);
-```
+$app_secret = 'password';
+$request = array(
+	'api_key'=>'12345abc', 
+	'user_id' => '5432b03462ccc7ea7bcc2c41', 
+	'first_name' => 'Joe', 
+	'last_name'=>'Xample', 
+	'email'=>'joex@domain.com', 
+	'context_id'=>1,
+	'context_name'=>'Group Name',
+	'context_role'=>'presenter',
+	'expiration'=>time() + 180; // expires after 180 seconds
+);
+ksort($request); // sort alphabetically by key
+$request['signature'] = md5(join('',array_values($request)) . $app_secret);
+
 
 ##### Generating a signature in Coldfusion
 
