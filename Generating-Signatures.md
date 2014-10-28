@@ -36,7 +36,7 @@ $request = array(
 );
 ksort($request); // sort alphabetically by key
 $request['signature'] = md5(join('',array_values($request)) . $app_secret);
-
+```
 
 ##### Generating a signature in Coldfusion
 
