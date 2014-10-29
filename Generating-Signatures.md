@@ -1,8 +1,8 @@
 Generating a signature
-A validation key is generated used an md5 hash combining the following properties:
+A validation key is generated used an sha1 hmac:
 
 ```
-md5(app_key + secret_key + user_id + timestamp)
+hash_hmac('sha1', sorted_values, secret)
 ```
 
 ##### Generating a signature in Node.js
@@ -35,7 +35,7 @@ $request = array(
 	'expiration'=>time() + 180; // expires after 180 seconds
 );
 ksort($request); // sort alphabetically by key
-$request['signature'] = md5(join('',array_values($request)) . $app_secret);
+$request['hmac'] = hash_hmac('sha1', join('',array_values($request)), $app_secret);
 ```
 
 ##### Generating a signature in Coldfusion
