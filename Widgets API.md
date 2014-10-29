@@ -63,6 +63,8 @@ Invoked when the authorization has failed.
 ####Example
 
 ```js
+var signature = "5eb63bbbe01eeed093cb22bb8f5acdc3";
+var expires = 1413496405;
 goreact.authorize({
     api_key: "9plmvlph",
     user_id: "5432b03462ccc7ea7bcc2c41",
@@ -70,10 +72,8 @@ goreact.authorize({
     context_name: "Business Ed",
     context_role: "instructor",
     name: "John Smith",
-    email: "john.smith@campus.edu",
-    signature: "5eb63bbbe01eeed093cb22bb8f5acdc3",
-    timestamp: 1413496405
-});
+    email: "john.smith@campus.edu"
+}, signature, expires);
 
 goreact.on('authorize::success', function(evt, widget) {...});
 
