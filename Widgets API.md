@@ -1,16 +1,8 @@
-A lightweight library for interfacing with GoREACT widgets.
-
-##Paste the following code
-
-Paste the following code on to each page of you site you would like to access GoREACT widgets. For single-page applications, only paste it once on the main index page.
-
-```js
-!function(){function a(a){var c=[];c.methods=a.split(" "),c.factory=function(a){return function(){var b=Array.prototype.slice.call(arguments);return b.unshift(a),c.push(b),c}};for(var d=0;d<c.methods.length;d++){var e=c.methods[d];c[e]=c.factory(e)}var f=document.getElementsByTagName("script")[0];f.parentNode.insertBefore(b,f),window["goreact"]=c}var b=document.createElement("script");b.type="text/javascript",b.async=!0,b.src="../build/widgets.js",a("init on destroy record upload playback collaborate list")}();
-```
+The documentation provides the currently available public API.
 
 ##Authorization
 
-###goreact.authorize( settings )
+###goreact.authorize( settings : Object ) : void
 ---
 
 Used to authorize GoReact and validate user. This function must be called and completed before any other API calls are made.
@@ -88,7 +80,7 @@ goreact.on('authorize::success', function(evt, widget) {...});
 goreact.on('authorize::error', function(evt, widget) {...});
 ```
 
-###goreact.record( options )
+###goreact.record( options : Object ) : void
 ---
 
 Loads a recording widget.
@@ -106,7 +98,7 @@ Loads a recording widget.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
 
-###goreact.upload( options )
+###goreact.upload( options : Object ) : void
 ---
 
 Loads an upload widget.
@@ -123,7 +115,7 @@ Loads an upload widget.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
-###goreact.list( options )
+###goreact.list( options : Object ) : void
 ---
 
 Loads a widget listing recorded videos.
@@ -136,7 +128,7 @@ Loads a widget listing recorded videos.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
-###goreact.playback( options )
+###goreact.playback( options : Object ) : void
 ---
 
 Loads a playback widget to play a particular session.
@@ -153,7 +145,7 @@ This ID is used to load the media and its dependencies in the recording widget.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
-###goreact.collaborate( options )
+###goreact.collaborate( options : Object ) : void
 ---
 
 Loads a widget to invoke reviewing and feedback of a video.
@@ -170,12 +162,12 @@ This ID is used to load the media and its dependencies in the recording widget.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
-###goreact.destroy( widgetId )
+###goreact.destroy( widgetId : String ) : void
 ---
 
 Unloads a widget by ID.
 
-###goreact.on( event, handler )
+###goreact.on( event : String , handler : Function ) : void
 ---
 
 Subscribes to events dispatched by the widgets.
