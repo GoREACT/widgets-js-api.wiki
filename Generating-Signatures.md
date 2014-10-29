@@ -5,20 +5,6 @@ A validation key is generated used an sha1 hmac:
 hash_hmac('sha1', sorted_values, secret)
 ```
 
-##### Generating a signature in Node.js
-
-```js
-var crypto = require('crypto');
-
-var app_key = "9plmvlph";
-var app_secret = "super_secret_key";
-var user_id = "5432b03462ccc7ea7bcc2c41";
-var expiration = Math.floor(Date.now() / 1000) + 180; // expires after 180 seconds
-
-var str = app_key + app_secret + user_id + expiration;
-var signature = crypto.createHash('md5').update(str).digest("hex");
-```
-
 ##### Generating a signature in PHP
 
 ```php
@@ -36,6 +22,20 @@ $request = array(
 );
 ksort($request); // sort alphabetically by key
 $request['hmac'] = hash_hmac('sha1', join('',array_values($request)), $app_secret);
+```
+
+##### Generating a signature in Node.js
+
+```js
+var crypto = require('crypto');
+
+var app_key = "9plmvlph";
+var app_secret = "super_secret_key";
+var user_id = "5432b03462ccc7ea7bcc2c41";
+var expiration = Math.floor(Date.now() / 1000) + 180; // expires after 180 seconds
+
+var str = app_key + app_secret + user_id + expiration;
+var signature = crypto.createHash('md5').update(str).digest("hex");
 ```
 
 ##### Generating a signature in Coldfusion
