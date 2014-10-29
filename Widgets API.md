@@ -2,7 +2,7 @@ The documentation provides the currently available public API.
 
 ##Authorization
 
-####goreact.authorize( settings : Object, signature: String, expires: Number ) : void
+####goreact.authorize( settings : Object, signature: String ) : void
 ---
 
 Used to authorize GoReact and validate user. This function must be called and completed before any other API calls are made.
@@ -64,7 +64,6 @@ Invoked when the authorization has failed.
 
 ```js
 var signature = "5eb63bbbe01eeed093cb22bb8f5acdc3";
-var expires = 1413496405;
 goreact.authorize({
     api_key: "9plmvlph",
     user_id: "5432b03462ccc7ea7bcc2c41",
@@ -72,8 +71,9 @@ goreact.authorize({
     context_name: "Business Ed",
     context_role: "instructor",
     name: "John Smith",
-    email: "john.smith@campus.edu"
-}, signature, expires);
+    email: "john.smith@campus.edu",
+    expires: 1413496405
+}, signature);
 
 goreact.on('authorize::success', function(evt, widget) {...});
 
