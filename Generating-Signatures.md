@@ -24,7 +24,7 @@ ksort($request); // sort alphabetically by key
 $request['hmac'] = hash_hmac('sha1', join('',array_values($request)), $app_secret);
 ```
 
-##### Generating a signature in Node.js
+##### Generating a signature in Node.js (outdated)
 
 ```js
 var crypto = require('crypto');
@@ -38,7 +38,7 @@ var str = app_key + app_secret + user_id + expiration;
 var signature = crypto.createHash('md5').update(str).digest("hex");
 ```
 
-##### Generating a signature in Coldfusion
+##### Generating a signature in Coldfusion (outdated)
 
 ```js
 app_key = "9plmvlph";
@@ -50,7 +50,7 @@ str = app_key + app_secret + user_id + timestamp;
 signature = LCase(Hash(str));
 ```
 
-##### Generating a signature in Python
+##### Generating a signature in Python (outdated)
 
 ```python
 import md5
@@ -68,7 +68,7 @@ m.update(str)
 signature = m.hexdigest()
 ```
 
-##### Generating a signature in Ruby
+##### Generating a signature in Ruby (outdated)
 
 ```ruby
 require "digest"
@@ -83,7 +83,7 @@ str = app_key + app_secret + user_id + timestamp;
 signature = Digest::MD5.hexdigest(str);
 ```
 
-##### Generating a signature in Go
+##### Generating a signature in Go (outdated)
 
 ```go
 package main
