@@ -2,7 +2,7 @@ The documentation provides the currently available public API.
 
 ##Authorization
 
-###goreact.authorize( settings : Object ) : void
+###goreact.authorize( settings : Object, signature: String, expiration: Number ) : void
 ---
 
 Used to authorize GoReact and validate user. This function must be called and completed before any other API calls are made.
