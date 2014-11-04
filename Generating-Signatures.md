@@ -20,5 +20,5 @@ $request = array(
 	'expiration'=>time() + 180 // expires after 180 seconds
 );
 ksort($request); // sort alphabetically by key
-$request['hmac'] = hash_hmac('sha1', join('',array_values($request)), $app_secret);
+$signature = hash_hmac('sha1', join('',array_values($request)), $app_secret);
 ```
