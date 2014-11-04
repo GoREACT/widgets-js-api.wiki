@@ -17,7 +17,7 @@ $request = array(
 	'context_id'=>1,
 	'context_name'=>'Group Name',
 	'context_role'=>'presenter',
-	'expiration'=>time() + 180 // expires after 180 seconds
+	'expires'=>time() + 180 // expires after 180 seconds
 );
 ksort($request); // sort alphabetically by key
 $signature = hash_hmac('sha1', join('',array_values($request)), $app_secret);
