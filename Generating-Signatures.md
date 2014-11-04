@@ -1,5 +1,4 @@
-Generating a signature
-A validation key is generated used an sha1 hmac:
+Generating a signature using HMAC-SHA1:
 
 ```
 hash_hmac('sha1', sorted_values, secret)
