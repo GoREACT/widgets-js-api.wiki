@@ -97,6 +97,47 @@ Loads a recording widget.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
+####Example
+
+```js
+var signature = "5eb63bbbe01eeed093cb22bb8f5acdc3";
+goreact.authorize({
+    api_key: "9plmvlph",
+    user_id: "5432b03462ccc7ea7bcc2c41",
+    context_id: "5432b0923ea55a487d96b076",
+    context_name: "Business Ed",
+    context_role: "instructor",
+    name: "John Smith",
+    email: "john.smith@campus.edu",
+    expires: 1413496405
+}, signature);
+
+goreact.on('record::ready', function(evt, widget, data) {...});
+
+goreact.on('record::error', function(evt, widget, data) {...});
+
+goreact.on('record::destroyed', function(evt, widget, data) {...});
+
+goreact.on('record::start', function(evt, widget, data) {...});
+
+goreact.on('record::stop', function(evt, widget, data) {...});
+
+goreact.on('record::started', function(evt, widget, data) {...});
+
+goreact.on('record::stopped', function(evt, widget, data) {...});
+
+goreact.on('record::post', function(evt, widget, data) {...});
+
+goreact.on('record::postSuccess', function(evt, widget, data) {...});
+
+goreact.on('record::postError', function(evt, widget, data) {...});
+
+goreact.on('record::discard', function(evt, widget, data) {...});
+
+goreact.on('record::discardSuccess', function(evt, widget, data) {...});
+
+goreact.on('record::discardError', function(evt, widget, data) {...});
+```
 
 ###goreact.upload( options : Object ) : void
 ---
