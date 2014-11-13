@@ -87,7 +87,7 @@ Loads a recording widget.
 
 **require_title : Boolean** 
 
-*Optional.* Whether a title is required for the recording. Default is true.
+*Optional.* Whether a title is required before recording is posted. Default is true.
 
 **container : &lt;body> / DOM / Style** 
 
@@ -103,9 +103,9 @@ Loads a recording widget.
 
 Loads an upload widget.
 
-**title : String** 
+**require_title : Boolean** 
 
-*Optional.* Name of the recording. Will display in widget and show up in the list with title.
+*Optional.* Whether a title is required before upload is posted. Default is true.
 
 **container : &lt;body> / DOM / Style** 
 
