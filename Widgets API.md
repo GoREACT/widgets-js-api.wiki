@@ -75,9 +75,9 @@ goreact.authorize({
     expires: 1413496405
 }, signature);
 
-goreact.on('authorize::success', function(evt, widget, data) {...});
+goreact.on('authorize::success', function(evt, widget) {...});
 
-goreact.on('authorize::error', function(evt, widget, data) {...});
+goreact.on('authorize::error', function(evt, widget) {...});
 ```
 
 ###goreact.record( options : Object ) : void
