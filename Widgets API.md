@@ -176,72 +176,54 @@ The following events are dispatched when goreact.upload() is called.
 
 **upload::fileAdded**
 
-Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
-
-**upload::submit**
-
-Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+Invoked when a file has been added to the upload queue.
 
 **upload::start**
 
-Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+Invoked when a file upload starts.
 
 **upload::stop**
 
-Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+Invoked when a file upload has stopped.
 
 **upload::active**
 
-Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+Invoked when the uploader becomes active or inactive, i.e. a file is being uploaded.
 
 **upload::userAborted**
 
-Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+Invoked when the user intentionally cancels the upload.
 
-**upload::userAborted**
+**upload::success**
 
-Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+Invoked when a file successfully uploads.
 
-**upload::userAborted**
+**upload::failed**
 
-Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+Invoked when a file fails to upload.
 
-**upload::userAborted**
+**upload::post**
 
-Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+Invoked when the user has saved the uploaded media.
+
+**upload::postSuccess**
+
+Invoked when the uploaded media is successfully saved.
+
+**upload::postError**
+
+Invoked when the uploaded media failed to save.
 
 ```js
 goreact.upload({
      container: element
 });
 
-goreact.on('upload::ready', function(evt, widget, data) {...});
+goreact.on('upload::fileAdded', function(evt, widget, file) {...});
 
-goreact.on('upload::error', function(evt, widget, data) {...});
+goreact.on('upload::start', function(evt, widget) {...});
 
-goreact.on('upload::destroyed', function(evt, widget, data) {...});
-
-goreact.on('upload::active', function(evt, widget, data) {...});
-
-goreact.on('upload::fileAdded', function(evt, widget, data) {...});
-
-goreact.on('upload::start', function(evt, widget, data) {...});
-
-goreact.on('upload::stop', function(evt, widget, data) {...});
-
-goreact.on('upload::submit', function(evt, widget, data) {...});
-
-goreact.on('upload::userAborted', function(evt, widget, data) {...});
-
-goreact.on('upload::success', function(evt, widget, data) {...});
-
-goreact.on('upload::failed', function(evt, widget, data) {...});
-
-goreact.on('upload::post', function(evt, widget, data) {...});
-
-goreact.on('upload::postSuccess', function(evt, widget, data) {...});
-
-goreact.on('upload::postError', function(evt, widget, data) {...});
+goreact.on('upload::stop', function(evt, widget) {...});
 ```
 
 ###goreact.list( options : Object ) : void
