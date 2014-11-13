@@ -100,17 +100,6 @@ Loads a recording widget.
 ####Example
 
 ```js
-var signature = "5eb63bbbe01eeed093cb22bb8f5acdc3";
-goreact.authorize({
-    api_key: "9plmvlph",
-    user_id: "5432b03462ccc7ea7bcc2c41",
-    context_id: "5432b0923ea55a487d96b076",
-    context_name: "Business Ed",
-    context_role: "instructor",
-    name: "John Smith",
-    email: "john.smith@campus.edu",
-    expires: 1413496405
-}, signature);
 
 goreact.on('record::ready', function(evt, widget, data) {...});
 
