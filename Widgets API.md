@@ -169,7 +169,7 @@ When true, the goreact_id represents a collaboration session template from which
 ###goreact.destroy( widgetId : String ) : void
 ---
 
-Unloads a widget by ID.
+Destroy a widget by its ID.
 
 ###goreact.on( event : String , handler : Function ) : void
 ---
