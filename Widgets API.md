@@ -214,6 +214,8 @@ Invoked when the uploaded media is successfully saved.
 
 Invoked when the uploaded media failed to save.
 
+####Example
+
 ```js
 goreact.upload({
      container: element
@@ -239,16 +241,13 @@ Loads a widget listing recorded videos.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
+####Example
+
 ```js
 goreact.list({
      container: element
 });
 
-goreact.on('list::ready', function(evt, widget, data) {...});
-
-goreact.on('list::error', function(evt, widget, data) {...});
-
-goreact.on('list::destroyed', function(evt, widget, data) {...});
 ```
 ###goreact.playback( options : Object ) : void
 ---
