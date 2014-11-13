@@ -87,7 +87,7 @@ Loads a recording widget.
 
 **require_title : Boolean** 
 
-*Optional.* Whether a title is required before recording is posted. Default is true.
+*Optional.* Whether a title is required before the recording is posted. Default is true.
 
 **container : &lt;body> / DOM / Style** 
 
@@ -139,7 +139,7 @@ Loads an upload widget.
 
 **require_title : Boolean** 
 
-*Optional.* Whether a title is required before upload is posted. Default is true.
+*Optional.* Whether a title is required before the upload is posted. Default is true.
 
 **container : &lt;body> / DOM / Style** 
 
@@ -148,6 +148,39 @@ Loads an upload widget.
 1. **Default:** &lt;body> tag.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
+
+goreact.upload({
+     container: element
+});
+
+goreact.on('upload::ready', function(evt, widget, data) {...});
+
+goreact.on('upload::error', function(evt, widget, data) {...});
+
+goreact.on('upload::destroyed', function(evt, widget, data) {...});
+
+goreact.on('upload::active', function(evt, widget, data) {...});
+
+goreact.on('upload::fileAdded', function(evt, widget, data) {...});
+
+goreact.on('upload::start', function(evt, widget, data) {...});
+
+goreact.on('upload::stop', function(evt, widget, data) {...});
+
+goreact.on('upload::submit', function(evt, widget, data) {...});
+
+goreact.on('upload::userAborted', function(evt, widget, data) {...});
+
+goreact.on('upload::success', function(evt, widget, data) {...});
+
+goreact.on('upload::failed', function(evt, widget, data) {...});
+
+goreact.on('upload::post', function(evt, widget, data) {...});
+
+goreact.on('upload::postSuccess', function(evt, widget, data) {...});
+
+goreact.on('upload::postError', function(evt, widget, data) {...});
+```
 
 ###goreact.list( options : Object ) : void
 ---
