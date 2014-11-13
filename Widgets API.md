@@ -101,7 +101,7 @@ Loads a recording widget.
 
 ```js
 
-goreact.upload({
+goreact.record({
      container: element
 });
 
