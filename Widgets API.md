@@ -101,6 +101,10 @@ Loads a recording widget.
 
 ```js
 
+goreact.upload({
+     container: element
+});
+
 goreact.on('record::ready', function(evt, widget, data) {...});
 
 goreact.on('record::error', function(evt, widget, data) {...});
