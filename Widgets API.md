@@ -141,10 +141,6 @@ Invoked when the recording is successfully discarded.
 
 Invoked when the recording failed to be discarded.
 
-**record::post**
-
-Invoked when the recording has stopped.
-
 ####Example
 
 ```js
@@ -152,31 +148,9 @@ goreact.record({
      container: element
 });
 
-goreact.on('record::ready', function(evt, widget, data) {...});
-
-goreact.on('record::error', function(evt, widget, data) {...});
-
-goreact.on('record::destroyed', function(evt, widget, data) {...});
-
 goreact.on('record::start', function(evt, widget, data) {...});
 
 goreact.on('record::stop', function(evt, widget, data) {...});
-
-goreact.on('record::started', function(evt, widget, data) {...});
-
-goreact.on('record::stopped', function(evt, widget, data) {...});
-
-goreact.on('record::post', function(evt, widget, data) {...});
-
-goreact.on('record::postSuccess', function(evt, widget, data) {...});
-
-goreact.on('record::postError', function(evt, widget, data) {...});
-
-goreact.on('record::discard', function(evt, widget, data) {...});
-
-goreact.on('record::discardSuccess', function(evt, widget, data) {...});
-
-goreact.on('record::discardError', function(evt, widget, data) {...});
 ```
 
 ###goreact.upload( options : Object ) : void
@@ -195,6 +169,46 @@ Loads an upload widget.
 1. **Default:** &lt;body> tag.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
+
+####Events
+
+The following events are dispatched when goreact.upload() is called.
+
+**upload::fileAdded**
+
+Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+
+**upload::submit**
+
+Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+
+**upload::start**
+
+Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+
+**upload::stop**
+
+Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+
+**upload::active**
+
+Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+
+**upload::userAborted**
+
+Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+
+**upload::userAborted**
+
+Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+
+**upload::userAborted**
+
+Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
+
+**upload::userAborted**
+
+Invoked when the uploader becomes active or inactive, meaning a file is being uploaded.
 
 ```js
 goreact.upload({
