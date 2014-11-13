@@ -97,11 +97,53 @@ Loads a recording widget.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
-Events
+####Events
 
 The following events are dispatched when goreact.record() is called.
 
+**record::start**
 
+Invoked when the user has started the recording.
+
+**record::started**
+
+Invoked when the recording has started.
+
+**record::stop**
+
+Invoked when the user has stopped the recording.
+
+**record::stopped**
+
+Invoked when the recording has stopped.
+
+**record::post**
+
+Invoked when the user has saved the recording.
+
+**record::postSuccess**
+
+Invoked when the recording is successfully saved.
+
+**record::postError**
+
+Invoked when the recording failed to save.
+
+**record::discard**
+
+Invoked when the user has discarded the recording.
+
+**record::discardSuccess**
+
+Invoked when the recording is successfully discarded.
+
+**record::discardError**
+
+Invoked when the recording failed to be discarded.
+
+**record::post**
+
+Invoked when the recording has stopped.
 
 ####Example
 
