@@ -152,7 +152,11 @@ Loads a widget to invoke reviewing and feedback of a video.
 
 **goreact_id : String** 
 
-This ID is used to load the media and its dependencies in the recording widget.
+This ID is used to load the media and its dependencies.
+
+**use_as_template : Boolean** 
+
+When true, the goreact_id represents a collaboration session template from which to create a new collaboration session. Default is false.
 
 **container : &lt;body> / DOM / Style** 
 
