@@ -75,9 +75,9 @@ goreact.authorize({
     expires: 1413496405
 }, signature);
 
-goreact.on('authorize::success', function(evt, widget) {...});
+goreact.on('authorize::success', function(evt, widget, data) {...});
 
-goreact.on('authorize::error', function(evt, widget) {...});
+goreact.on('authorize::error', function(evt, widget, data) {...});
 ```
 
 ###goreact.record( options : Object ) : void
@@ -100,7 +100,6 @@ Loads a recording widget.
 ####Example
 
 ```js
-
 goreact.record({
      container: element
 });
@@ -150,7 +149,6 @@ Loads an upload widget.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
 ```js
-
 goreact.upload({
      container: element
 });
@@ -197,6 +195,17 @@ Loads a widget listing recorded videos.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
+```js
+goreact.list({
+     container: element
+});
+
+goreact.on('list::ready', function(evt, widget, data) {...});
+
+goreact.on('list::error', function(evt, widget, data) {...});
+
+goreact.on('list::destroyed', function(evt, widget, data) {...});
+```
 ###goreact.playback( options : Object ) : void
 ---
 
@@ -213,6 +222,26 @@ This ID is used to load the media and its dependencies in the recording widget.
 1. **Default:** &lt;body> tag.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
+
+```js
+goreact.playback({
+     container: element
+});
+
+goreact.on('playback::ready', function(evt, widget, data) {...});
+
+goreact.on('playback::error', function(evt, widget, data) {...});
+
+goreact.on('playback::destroyed', function(evt, widget, data) {...});
+
+goreact.on('playback::play', function(evt, widget, data) {...});
+
+goreact.on('playback::pause', function(evt, widget, data) {...});
+
+goreact.on('playback::seek', function(evt, widget, data) {...});
+
+goreact.on('playback::buffer', function(evt, widget, data) {...});
+```
 
 ###goreact.collaborate( options : Object ) : void
 ---
@@ -234,6 +263,18 @@ When true, the goreact_id represents a collaboration session template from which
 1. **Default:** &lt;body> tag.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
+
+```js
+goreact.collaborate({
+     container: element
+});
+
+goreact.on('collaborate::ready', function(evt, widget, data) {...});
+
+goreact.on('collaborate::error', function(evt, widget, data) {...});
+
+goreact.on('collaborate::destroyed', function(evt, widget, data) {...});
+```
 
 ###goreact.destroy( widgetId : String ) : void
 ---
