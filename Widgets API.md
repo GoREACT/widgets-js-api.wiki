@@ -156,7 +156,7 @@ This ID is used to load the media and its dependencies.
 
 **use_as_template : Boolean** 
 
-When true, the goreact_id represents a collaboration session template from which to create a new collaboration session. Default is false.
+When true, the goreact_id represents a collaboration session template from which a new collaboration session will be created. Default is false.
 
 **container : &lt;body> / DOM / Style** 
 
