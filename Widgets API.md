@@ -149,6 +149,8 @@ Loads an upload widget.
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
+```js
+
 goreact.upload({
      container: element
 });
