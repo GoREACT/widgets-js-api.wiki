@@ -293,6 +293,7 @@ Invoked when an error occurs before or during playback.
 ####Example
 ```js
 goreact.playback({
+     goreact_id: 1234,
      container: element
 });
 goreact.on('playback::play', function(evt, widget, data) {...});
@@ -327,14 +328,9 @@ When true, the goreact_id represents a collaboration session template from which
 
 ```js
 goreact.collaborate({
+     goreact_id: 1234,
      container: element
 });
-
-goreact.on('collaborate::ready', function(evt, widget, data) {...});
-
-goreact.on('collaborate::error', function(evt, widget, data) {...});
-
-goreact.on('collaborate::destroyed', function(evt, widget, data) {...});
 ```
 
 ###goreact.destroy( widgetId : String ) : void
