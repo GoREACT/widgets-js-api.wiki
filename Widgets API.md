@@ -85,9 +85,9 @@ goreact.on('authorize::error', function(evt, widget) {...});
 
 Loads a recording widget.
 
-**title : String** 
+**require_title : Boolean** 
 
-*Optional.* Name of the recording. Will display in widget and show up in the list with title.
+*Optional.* Whether a title is required for the recording. Default is true.
 
 **container : &lt;body> / DOM / Style** 
 
