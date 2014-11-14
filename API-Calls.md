@@ -58,7 +58,7 @@ POST JSON Data:
 ```
 [
   {
-    "user_id": "142",
+    "user_id": "abc123",
     "data": [
       {
         "total": "20",
@@ -68,7 +68,7 @@ POST JSON Data:
     ]
   },
   {
-    "user_id": "144",
+    "user_id": "def456",
     "data": [
       {
         "total": "16",
