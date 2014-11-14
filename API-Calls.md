@@ -11,7 +11,7 @@ Redirects to a displayable image file. This file may be in `jpg` or `png` format
 ## Reports
     POST /v1/report
 
-Retrieves data set based the requested report and user IDs.
+Retrieves data set based on the requested POST parameters.
 
 #### Required URL Parameters
 
@@ -24,9 +24,9 @@ Retrieves data set based the requested report and user IDs.
 
 #### Available POST Parameters
 
-* report - String. Available reports: `getUserVideoViews`, `getUserFeedbackGiven`, `getUserFeedbackRec`, `getUserVideoCount`
-* users - Array of user IDs
-* groups - Array of group IDs. **Only available to the `getUserFeedbackGiven` report**
+* report - String. Required. Available reports: `getUserVideoViews`, `getUserFeedbackGiven`, `getUserFeedbackRec`, `getUserVideoCount`
+* users - Array. Required (unless using `groups` for the `getUserFeedbackGiven` report)
+* groups - Array. Optional. **Only available to the `getUserFeedbackGiven` report**
 
 #### Examples
 
