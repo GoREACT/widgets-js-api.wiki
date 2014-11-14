@@ -28,7 +28,7 @@ Retrieves data set based on the requested POST parameters.
 * users - Array. Required (unless using `groups` for the `getUserFeedbackGiven` report)
 * groups - Array. Optional. **Only available to the `getUserFeedbackGiven` report**
 
-#### Examples
+#### Example Requests
 
 URL: 
 ```
@@ -54,6 +54,33 @@ POST JSON Data:
         def456
     ]
 }
+```
+
+#### Example Return Data
+
+```
+[
+  {
+    "user_id": "142",
+    "data": [
+      {
+        "total": "20",
+        "user_created": "19",
+        "external": "1"
+      }
+    ]
+  },
+  {
+    "user_id": "144",
+    "data": [
+      {
+        "total": "16",
+        "user_created": "16",
+        "external": "0"
+      }
+    ]
+  }
+]
 ```
 
 << Insert Adding Media Doc here >>
