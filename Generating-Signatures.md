@@ -19,6 +19,16 @@ $request = array(
 	'context_role'=>'presenter',
 	'expires'=>time() + 180 // expires after 180 seconds
 );
-ksort($request); // sort alphabetically by key
-$signature = hash_hmac('sha1', join('',array_values($request)), $app_secret);
+
+// sort payload by key
+ksort($request);
+
+// assemble query parts
+$query_parts = array();
+foreach ($request as $key => $value){
+    $query_parts[] = $key . '=' . rawurlencode($value);
+}
+
+$enc_request = rawurlencode( implode('&', $query_parts));
+$signature = base64_encode(hash_hmac('sha1', $enc_request, $app_secret, true));
 ```
