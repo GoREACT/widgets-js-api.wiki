@@ -324,11 +324,11 @@ This ID is used to load the media and its dependencies.
 
 **use_as_template : Boolean** 
 
+When true, the goreact_id represents a collaboration session template from which a new collaboration session will be created. Default is false.
+
 **persist : Object** 
 
 *Optional.* Transient data which will persist until the final callback occurs.
-
-When true, the goreact_id represents a collaboration session template from which a new collaboration session will be created. Default is false.
 
 **container : &lt;body> / DOM / Style** 
 
