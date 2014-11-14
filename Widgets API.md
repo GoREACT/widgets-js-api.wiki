@@ -89,6 +89,10 @@ Loads a recording widget.
 
 *Optional.* Whether a title is required before the recording is posted. Default is true.
 
+**persist : Object** 
+
+*Optional.* Transient data which will persist until the final callback occurs.
+
 **container : &lt;body> / DOM / Style** 
 
 *Optional.* The container indicates where to load the widget. There are three options available:
@@ -161,6 +165,10 @@ Loads an upload widget.
 **require_title : Boolean** 
 
 *Optional.* Whether a title is required before the upload is posted. Default is true.
+
+**persist : Object** 
+
+*Optional.* Transient data which will persist until the final callback occurs.
 
 **container : &lt;body> / DOM / Style** 
 
@@ -315,6 +323,10 @@ Loads a widget to invoke reviewing and feedback of a video.
 This ID is used to load the media and its dependencies.
 
 **use_as_template : Boolean** 
+
+**persist : Object** 
+
+*Optional.* Transient data which will persist until the final callback occurs.
 
 When true, the goreact_id represents a collaboration session template from which a new collaboration session will be created. Default is false.
 
