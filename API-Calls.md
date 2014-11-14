@@ -13,16 +13,22 @@ Redirects to a displayable image file. This file may be in `jpg` or `png` format
 
 Retrieves data set based the requested report and user IDs.
 
-##### Required URL Parameters
+#### Required URL Parameters
 
 * api_key
 * signature
 
-##### Optional URL Parameters
+#### Optional URL Parameters
 
 * expires
 
-##### Examples
+#### Available POST Parameters
+
+* report - String. Available reports: `getUserVideoViews`, `getUserFeedbackGiven`, `getUserFeedbackRec`, `getUserVideoCount`
+* users - Array of user IDs
+* groups - Array of group IDs. **Only available to the `getUserFeedbackGiven` report**
+
+#### Examples
 
 URL: 
 ```
@@ -38,7 +44,9 @@ POST JSON Data:
         def456
     ]
 }
+```
 
+```
 {
     "report": "getUserFeedbackGiven",
     "groups": [
