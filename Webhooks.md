@@ -15,6 +15,8 @@ GoReact will call a webhook with the following information after a recording or 
     // Media file size (in bytes)
     media_size: 12312320,
     // Media duration (in ms)
-    media_duration: 1231231
+    media_duration: 1231231,
+    // Media title
+    media_title: "My media",
 }
 ```
