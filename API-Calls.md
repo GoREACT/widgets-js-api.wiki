@@ -13,14 +13,11 @@ Redirects to a displayable image file. This file may be in `jpg` or `png` format
 
 Retrieves data set based on the requested POST parameters.
 
-#### Required URL Parameters
+#### Available URL Parameters
 
-* api_key
-* signature
-
-#### Optional URL Parameters
-
-* expires
+* api_key - Required
+* signature - Required
+* expires - Optional
 
 #### Available POST Parameters
 
