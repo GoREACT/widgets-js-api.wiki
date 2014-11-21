@@ -26,14 +26,16 @@ Retrieves data set based on the requested POST parameters.
 * groups - Array. Optional. **Only available to the `getUserFeedbackGiven` report**
 * goreact_id - String. Optional. **Only available to the `getSessionFeedback` report**
 
-#### Example Requests
+#### Available Reports and Examples
 
-URL: 
+URL Example: 
 ```
 /v1/report?api_key=abc123&signature=QvuwabcFh0%2BBDL7aWO123hkD9OA=
 ```
 
-POST JSON Data: 
+##### Report: getUserVideoCount
+
+POST Example: 
 ```
 {
     "report": "getUserVideoCount",
@@ -42,6 +44,20 @@ POST JSON Data:
         def456
     ]
 }
+```
+
+Return Example:
+```
+[
+  {
+    "user_id": "abc123",
+    "data": {
+        "total": "20",
+        "user_created": "19",
+        "external": "1"
+    }
+  }
+]
 ```
 
 ```
