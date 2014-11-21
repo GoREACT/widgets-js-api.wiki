@@ -87,4 +87,30 @@ Return Example:
 ]
 ```
 
+##### Report: getUserFeedbackGiven
+
+POST Example:
+```
+{
+  "report": "getUserFeedbackGiven",
+  "users": [
+    "dev654",
+    "34b2bfdf",
+    "abc123456"
+  ]
+}
+```
+
+Return Example:
+```
+[
+  {
+    "user_id": "abc123",
+    "data": {
+      "comments": "0"
+    }
+  }
+]
+```
+
 << Insert Adding Media Doc here >>
