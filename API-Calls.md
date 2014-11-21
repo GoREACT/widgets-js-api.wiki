@@ -78,7 +78,7 @@ Return Example:
 ```
 [
   {
-    "user_id": "5432b03462ccc7ea7bcc2c411",
+    "user_id": "dev654",
     "data": {
       "total_views": 0,
       "unique_session_views": 0
@@ -106,6 +106,32 @@ POST Example with Groups:
 {
   "report": "getUserFeedbackGiven",
   "groups": [
+    "dev654",
+    "34b2bfdf",
+    "abc123456"
+  ]
+}
+```
+
+Return Example:
+```
+[
+  {
+    "user_id": "abc123",
+    "data": {
+      "comments": "0"
+    }
+  }
+]
+```
+
+##### Report: getUserFeedbackRec
+
+POST Example:
+```
+{
+  "report": "getUserFeedbackRec",
+  "users": [
     "dev654",
     "34b2bfdf",
     "abc123456"
