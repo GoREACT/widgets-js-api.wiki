@@ -38,11 +38,11 @@ URL Example:
 POST Example: 
 ```
 {
-    "report": "getUserVideoCount",
-    "users": [
-        abc123,
-        def456
-    ]
+  "report": "getUserVideoCount",
+  "users": [
+    "abc123",
+    "def456"
+  ]
 }
 ```
 
@@ -60,46 +60,29 @@ Return Example:
 ]
 ```
 
+##### Report: getUserVideoViews
+
+POST Example:
 ```
 {
-    "report": "getUserFeedbackGiven",
-    "groups": [
-        abc123,
-        def456
-    ]
+  "report": "getUserVideoViews",
+  "users": [
+    "dev654",
+    "34b2bfdf",
+    "abc123456"
+  ]
 }
 ```
 
-```
-{
-    "report": "getSessionFeedback",
-    "goreact_id": "adb123"
-}
-```
-
-#### Example Return Data
-
+Return Example:
 ```
 [
   {
-    "user_id": "abc123",
-    "data": [
-      {
-        "total": "20",
-        "user_created": "19",
-        "external": "1"
-      }
-    ]
-  },
-  {
-    "user_id": "def456",
-    "data": [
-      {
-        "total": "16",
-        "user_created": "16",
-        "external": "0"
-      }
-    ]
+    "user_id": "5432b03462ccc7ea7bcc2c411",
+    "data": {
+      "total_views": 0,
+      "unique_session_views": 0
+    }
   }
 ]
 ```
