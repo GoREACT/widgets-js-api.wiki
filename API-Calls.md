@@ -89,11 +89,23 @@ Return Example:
 
 ##### Report: getUserFeedbackGiven
 
-POST Example:
+POST Example with Users:
 ```
 {
   "report": "getUserFeedbackGiven",
   "users": [
+    "dev654",
+    "34b2bfdf",
+    "abc123456"
+  ]
+}
+```
+
+POST Example with Groups:
+```
+{
+  "report": "getUserFeedbackGiven",
+  "groups": [
     "dev654",
     "34b2bfdf",
     "abc123456"
