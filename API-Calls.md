@@ -21,7 +21,7 @@ Retrieves data set based on the requested POST parameters.
 
 #### Available POST Parameters
 
-* report - String. Required. Available reports: `getUserVideoViews`, `getUserFeedbackGiven`, `getUserFeedbackRec`, `getUserVideoCount`
+* report - String. Required
 * users - Array. Required (unless using `groups` for the `getUserFeedbackGiven` report)
 * groups - Array. Optional. **Only available to the `getUserFeedbackGiven` report**
 * goreact_id - String. Optional. **Only available to the `getSessionFeedback` report**
