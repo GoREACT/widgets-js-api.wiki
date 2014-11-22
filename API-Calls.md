@@ -151,4 +151,32 @@ Return Example:
 ]
 ```
 
+##### Report: getSessionFeedback
+
+POST Example:
+```
+{
+  "report": "getSessionFeedback",
+  "goreact_id": "abc123"
+}
+```
+
+Return Example:
+```
+[
+  {
+    "user_id": "koiu2h34",
+    "data": {
+        "first_name": "Jack",
+        "last_name": "Be Nimble",
+        "comments": [{
+          "date": "2014-11-21 20:51:31",
+          "time_marker": "231",
+          "feedback": "test1"
+        }]
+    }
+  }
+]
+```
+
 << Insert Adding Media Doc here >>
