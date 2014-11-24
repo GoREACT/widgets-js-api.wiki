@@ -172,7 +172,8 @@ Return Example:
         "comments": [{
           "date": "2014-11-21 20:51:31",
           "time_marker": "231",
-          "feedback": "test1"
+          "feedback": "test1",
+          "type": "text"
         }]
     }
   }
