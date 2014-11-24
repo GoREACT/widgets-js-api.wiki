@@ -48,16 +48,14 @@ POST Example:
 
 Return Example:
 ```
-[
-  {
-    "user_id": "abc123",
-    "data": {
-        "total": "20",
-        "user_created": "19",
-        "external": "1"
-    }
+[{
+  "user_id": "abc123",
+  "data": {
+    "total": "20",
+    "user_created": "19",
+    "external": "1"
   }
-]
+}]
 ```
 
 ##### Report: getUserVideoViews
@@ -76,15 +74,13 @@ POST Example:
 
 Return Example:
 ```
-[
-  {
-    "user_id": "dev654",
-    "data": {
-      "total_views": 0,
-      "unique_session_views": 0
-    }
+[{
+  "user_id": "dev654",
+  "data": {
+    "total_views": 0,
+    "unique_session_views": 0
   }
-]
+}]
 ```
 
 ##### Report: getUserFeedbackGiven
@@ -115,14 +111,12 @@ POST Example with Groups:
 
 Return Example:
 ```
-[
-  {
-    "user_id": "abc123",
-    "data": {
-      "comments": "0"
-    }
+[{
+  "user_id": "abc123",
+  "data": {
+    "comments": "0"
   }
-]
+}]
 ```
 
 ##### Report: getUserFeedbackRec
@@ -141,14 +135,12 @@ POST Example:
 
 Return Example:
 ```
-[
-  {
-    "user_id": "abc123",
-    "data": {
-      "comments": "0"
-    }
+[{
+  "user_id": "abc123",
+  "data": {
+    "comments": "0"
   }
-]
+}]
 ```
 
 ##### Report: getSessionFeedback
@@ -157,27 +149,28 @@ POST Example:
 ```
 {
   "report": "getSessionFeedback",
-  "goreact_id": "abc123"
+  "goreact_id": "abc123",
+  "filter": [{
+    "type": "text"
+  }]
 }
 ```
 
 Return Example:
 ```
-[
-  {
-    "user_id": "koiu2h34",
-    "data": {
-        "first_name": "Jack",
-        "last_name": "Be Nimble",
-        "comments": [{
-          "date": "2014-11-21 20:51:31",
-          "time_marker": "231",
-          "feedback": "test1",
-          "type": "text"
-        }]
-    }
+[{
+  "user_id": "koiu2h34",
+  "data": {
+    "first_name": "Jack",
+    "last_name": "Be Nimble",
+    "comments": [{
+      "date": "2014-11-21 20:51:31",
+      "time_marker": "231",
+      "feedback": "test1",
+      "type": "text"
+    }]
   }
-]
+}]
 ```
 
 << Insert Adding Media Doc here >>
