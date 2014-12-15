@@ -97,6 +97,8 @@ POST Example with Users:
 }
 ```
 
+If group IDs are supplied, feedback counts are given for users of the supplied groups, broken out per group.
+
 POST Example with Groups:
 ```
 {
