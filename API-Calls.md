@@ -85,6 +85,8 @@ Return Example:
 
 ##### Report: getUserFeedbackGiven
 
+If user IDs are passed, feedback counts are given for every group the user has given feedback in.
+
 POST Example with Users:
 ```
 {
@@ -97,7 +99,7 @@ POST Example with Users:
 }
 ```
 
-If group IDs are supplied, feedback counts are given for users of the supplied groups, broken out per group.
+If group IDs are supplied, feedback counts are given for users of the supplied groups, broken out per group. Limited by passed in group IDs.
 
 POST Example with Groups:
 ```
@@ -114,10 +116,15 @@ POST Example with Groups:
 Return Example:
 ```
 [{
-  "user_id": "abc123",
-  "data": {
-    "comments": "0"
-  }
+  "user_id": "01234567891011",
+  "data": [{
+    "group_id": "335",
+    "comments": "11"
+  }]
+},
+{
+  "user_id": "1010341",
+  "data": [ ]
 }]
 ```
 
