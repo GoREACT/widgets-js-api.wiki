@@ -182,4 +182,16 @@ Return Example:
 }]
 ```
 
+## Delete Session
+    DELETE /v1/delete-session
+
+Removes the specified session.
+
+#### Available URL Parameters
+
+* api_key - Required
+* signature - Required
+* session_id - Required
+* expires - Optional
+
 << Insert Adding Media Doc here >>
