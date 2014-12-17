@@ -158,7 +158,9 @@ POST Example:
 ```
 {
   "report": "getSessionFeedback",
-  "goreact_id": "abc123",
+  "goreact_ids": [
+    "abc123"
+  ],
   "filter": [{
     "type": "text"
   }]
@@ -168,17 +170,14 @@ POST Example:
 Return Example:
 ```
 [{
-  "user_id": "koiu2h34",
-  "data": {
-    "first_name": "Jack",
-    "last_name": "Be Nimble",
-    "comments": [{
-      "date": "2014-11-21 20:51:31",
-      "time_marker": "231",
-      "feedback": "test1",
-      "type": "text"
-    }]
-  }
+  "session_id": "546fa5ca074c4d1b30e5560d",
+  "comments": [{
+    "user_id": "01234567891011",
+    "date": "2014-11-21 20:51:31",
+    "time_marker": "231",
+    "feedback": "test1",
+    "type": "text"
+  }]
 }]
 ```
 
