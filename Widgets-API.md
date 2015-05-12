@@ -340,7 +340,7 @@ When true, the goreact_id represents a collaboration session template from which
 
 **media_url : String**
 
-*Optional.* A URL for a publicly-available media file. Should not be used when specifying a goreact_id.
+*Optional.* A URL for a publicly-available media file. Also include media_title, media_duration, media_size and media_thumbnail. Should not be used when specifying a goreact_id.
 
 **media_title : String**
 
