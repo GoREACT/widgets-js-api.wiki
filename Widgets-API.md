@@ -338,23 +338,23 @@ When true, the goreact_id represents a collaboration session template from which
 2. **DOM element:** serves as a container. The element controls the dimensions of the widget. Having the size defined either through width / height or absolute positioning is recommended.
 3. **Style:** Object that sets the style of the container created by GoREACT. This container acts like the default with the exception that you can set the dimensions, or any other property on the container.
 
-** media_url : String**
+**media_url : String**
 
 *Optional.* A URL for a publicly-available media file. Should not be used when specifying a goreact_id.
 
-** media_title : String**
+**media_title : String**
 
 *Optional.* A title for the external media file. Should not be used when specifying a goreact_id.
 
-** media_duration : Number**
+**media_duration : Number**
 
 *Optional.* The duration of the external media file in milliseconds. Should not be used when specifying a goreact_id.
 
-** media_size : Number**
+**media_size : Number**
 
 *Optional.* The size of the external media file in bytes. Should not be used when specifying a goreact_id.
 
-** media_thumbnail : String**
+**media_thumbnail : String**
 
 *Optional.* A URL for a thumbnail image of the external media file. Should not be used when specifying a goreact_id.
 
